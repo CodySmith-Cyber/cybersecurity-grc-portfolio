@@ -11,7 +11,7 @@ I am a cybersecurity student at the University of Maryland Global Campus (UMGC) 
 ## About Me
 
 - **Education:** Cybersecurity student, University of Maryland Global Campus (UMGC)
-- **Focus area:** Governance, Risk, and Compliance (GRC)
+- **Focus area:** Governance, Risk, and Compliance (GRC) & IAM
 - **Certification:** CompTIA A+ (December 2026)
 - **Currently pursuing:** CompTIA Network+ and CompTIA Security+ (in progress — not yet earned)
 - **Background:** U.S. Navy veteran (Seabees), 8 years of service
